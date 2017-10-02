@@ -9,3 +9,10 @@ The LanguageServerRobot tool can operate in two modes:
 - **Recording mode**: in this mode the LanguageServerMode behaves as Client and Server for intercepting and recording exchanged messages between the original client and the target server.
 - **Replay mode**: In this mode the LanguageServerMode is a client that communicates with the target server to replay recorded scripts.
 
+## Recording context ##
+
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSR_RecordingContext.png)
+
+## Replay context ##
+
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSR_ReplayContext.png)
