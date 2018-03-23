@@ -6,6 +6,8 @@ But its is intended to be launched by the LSR application itself using the _**-m
 
 ## Graphical User Interface
 The Graphical User Interface of the monitor looks like this:
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMMainScreen.png)
+
 
 
 
