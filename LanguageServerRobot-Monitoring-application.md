@@ -31,7 +31,10 @@ The File menu provides the following commands.
 | Setting... | Opens the preferences setting dialog box |
 | Quit | Quit the application |
 
-*** Setting... Command
+
+Setting... Command
+***
+
 
 
 ### View menu
