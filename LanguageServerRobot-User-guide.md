@@ -42,6 +42,7 @@ The LSR recording mode is specified using the following options:
 ## Replay mode
 In the LSR replay mode it is assumed that a user launches the LSR application as a standalone process, by specifying a script or a session file to replayed.
 The LSR replay mode is specified using the following options:
+
 | Options                   | Description                                          |
 | :------------------------ | :----------------------------------------------------|
 | -c, --client              | _Robot Client/Replay mode._, the LSR application is launched by the user as a standalone application. |
@@ -50,4 +51,4 @@ The LSR replay mode is specified using the following options:
 | --so, --soptions=VALUE    | _Server options_, here Server specific options can be specified as argument.s |
 | -e, --stoperror           | _Stop a replay at the first error_, this option tells LSR to stop replaying at the first difference encountered. |
 | --init=PATH               | _PATH is the json file for a LSP "initialize" request_, with this option one can specify a file containg the LSP JSon "initialize" request to be sent to the server, before replaying. This will override any other "initialize" request present in the script or session file.|
-| --config=PATH             | _PATH the json file for a LSP "workspace/didChangeConfiguration" notification._, with this option one can specify a file containing the Json representation of a LSP "workspace/didChangeConfiguration" notification to be sent to thge server, before replaying. This will override any other "workspace/didChangeConfiguration" notification present in the script or session file.|
+| --config=PATH             | _PATH the json file for a LSP "workspace/didChangeConfiguration" notification._, with this option one can specify a file containing the Json representation of a LSP "workspace/didChangeConfiguration" notification to be sent to thge server, before replaying. This will override any other "workspace/didChangeConfiguration" notification present in the script or session file. |
