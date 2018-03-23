@@ -8,7 +8,7 @@ The LanguageServerRobot is a Windows console application, which can be launched 
 **OPTIONS DESCRIPTION:**
 
 | Options                   | Description                                          | Détails |
-| ------------------------- | :----------------------------------------------------| |
+| ------------------------- | :----------------------------------------------------| :------ |
 | -l, --loglevel=VALUE      | _Logging level (1=Lifecycle, 2=Message, 3=Protocol)._| |
 | -v, --version             | _Show version_ | |
 | -h, --help                | _Show help_ | |
