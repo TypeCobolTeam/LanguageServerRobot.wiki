@@ -21,7 +21,7 @@ The menu bar provides the following menus:
 
 Following paragraphs will describe all menus.
 
-### File menu
+## File menu
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMFileMenu.png)
 
 The File menu provides the following commands.
@@ -32,13 +32,22 @@ The File menu provides the following commands.
 | Quit | Quit the application |
 
 
-Setting... Command
-***
+### Setting... Command
+The command displays the preferences setting dialog box.
+
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMSettingsDialog.png)
+
+The Preferences setting dialog has the following properties:
+
+| Property | Description |
+| :------- | :---------- |
+| Server Path | This property value is the location directory where the server application is installed on your machine. |
 
 
 
-### View menu
 
-### Test menu
+## View menu
+
+## Test menu
 
 
