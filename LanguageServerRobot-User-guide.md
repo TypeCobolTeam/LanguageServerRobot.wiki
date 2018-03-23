@@ -52,3 +52,16 @@ The LSR replay mode is specified using the following options:
 | -e, --stoperror           | _Stop a replay at the first error_, this option tells LSR to stop replaying at the first difference encountered. |
 | --init=PATH               | _PATH is the json file for a LSP "initialize" request_, with this option one can specify a file containg the LSP JSon "initialize" request to be sent to the server, before replaying. This will override any other "initialize" request present in the script or session file.|
 | --config=PATH             | _PATH the json file for a LSP "workspace/didChangeConfiguration" notification._, with this option one can specify a file containing the Json representation of a LSP "workspace/didChangeConfiguration" notification to be sent to thge server, before replaying. This will override any other "workspace/didChangeConfiguration" notification present in the script or session file. |
+
+
+## Inversion of Control Replay mode
+In the LSR Inversion of Control replay mode it is assumed that it is not a user that has launched the LSR application as a standalone process, but it is a server process which as decided to run LSR. Thus in replay mode if the server has redirected LSR standard Input/Output Stream to itsel, LSR send LSP message on its standard output Stream the server receice these message on  its standard Input Stream, and the server responds to LSR using its stadard Ouput Stream..
+
+We use Inversion of Control Replay Mode to create Server Unit tests that are replayed as Visual Studio Unit tests.
+
+The LSR Inversion of Control Replay mode options are the same than those used for the Replay mode, with in addtion the
+-ioc option.
+
+| Options                   | Description                                          |
+| :------------------------ | :----------------------------------------------------|
+| --ioc                     | _Inversion of control._ |
