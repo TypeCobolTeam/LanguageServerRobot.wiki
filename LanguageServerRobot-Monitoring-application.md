@@ -14,8 +14,21 @@ The Graphical User Interface of the monitor looks like this and its composed wit
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMMainScreen.png)
 
 ## Menu bar
+The menu bar provides the following menus:
+* The File menu
+* The View menu
+* The Test Menu
+
+Following paragraphs will describe all menus.
 
 ### File menu
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRFileMenu.png)
+The File menu provides the following commands.
+
+| Command | Description |
+| :------ | :---------- |
+| Setting | Opens the preferences setting dialog box |
+| Quit | Quit the application |
 
 ### View menu
 
