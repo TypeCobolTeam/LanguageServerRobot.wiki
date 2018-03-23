@@ -6,9 +6,9 @@ The LanguageServerRobot is a Windows console application, which can be launched 
 * TypeCobol.LanguageServerRobot [OPTIONS]
 
 **OPTIONS DESCRIPTION:**
-| Options | Description|
-|:--------|-----------:|
-|-l, |--loglevel=VALUE       _Logging level (1=Lifecycle, 2=Message, 3=Protocol)._|
+| Options                   | Description                                          |
+| ------------------------- | ----------------------------------------------------:|
+| -l, --loglevel=VALUE      | _Logging level (1=Lifecycle, 2=Message, 3=Protocol)._|
 
 -  -v, --version              _Show version_
 -  -h, --help                 _Show help_
