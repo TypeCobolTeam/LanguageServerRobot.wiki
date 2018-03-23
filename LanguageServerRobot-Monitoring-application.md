@@ -44,11 +44,7 @@ The Preferences setting dialog has the following properties:
 | Server Path | This property value is the location directory where the server application is installed on your machine. |
 | LSR path | This property value is the location directory where the TypeCobol.LanguageServerRobot.exe is installed on your machine |
 | Script Repository path | This propery value is the directory where session and script files are stored. | 
-| LSR Replay arguments | This property value is the Template arguments passed to the TYPECOBOL.LanguageServer.exe application. So : 
-* {0} will be set to the "Server Path" property value
-* {1} will be given the file path value of the script to be replayed
-* {2} will be given the server specific options value.
-| 
+| LSR Replay arguments | This property value is the Template arguments passed to the TYPECOBOL.LanguageServer.exe application. So : * {0} will be set to the "Server Path" property value. * {1} will be given the file path value of the script to be replayed. * {2} will be given the server specific options value.| 
 
 
 
