@@ -32,8 +32,8 @@ The LSR recording mode is specified using the following options:
 
 | Options                   | Description                                          |
 | :------------------------ | :----------------------------------------------------|
-| -r, --robot               | A Client launching a LSR process can redirect LSR standard Input/Output Stream, that is, it can send Json RPC LSP Messages using its output Stream an receive Json RPC LSP messages from the server using its Input Stream |
-| -s, --server=PATH         | _PATH is the server path_, it is the full path name to the server location, the server must be an Operating System executable process. |
+| -r, --robot               | A Client launching a LSR process can redirect LSR standard Input/Output Stream, that is, it can send Json RPC LSP Messages using its output Stream and receive Json RPC LSP messages from the server using its Input Stream. |
+| -s, --server=PATH         | _PATH is the server path_, it is the full path name to the server location, the server must be an Operating System executable process. LSR will redirect the server's standard Input/Output Stream to itself.|
 | -d, --dir=PATH            | _PATH is the Scripts repository directory_, it is the directory where all sessions files and scripts document files will be stored. The default value for this option is: _C:\Users\\**<user_name>**\\AppData\Roaming\LanguageServerRobot\Repository_. Here **<user_name>** is your user name on your machine|
 | --so, --soptions=VALUE    | _Server options_, here Server specific options can be specified as argument.s |
 | -m, --monitoring          | _Show the monitoring Window_, The Language Server Robot Monitoring (LSRM) application will be launched and shown.|
