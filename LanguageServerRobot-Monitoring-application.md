@@ -23,12 +23,16 @@ Following paragraphs will describe all menus.
 
 ### File menu
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMFileMenu.png)
+
 The File menu provides the following commands.
 
 | Command | Description |
 | :------ | :---------- |
-| Setting | Opens the preferences setting dialog box |
+| Setting... | Opens the preferences setting dialog box |
 | Quit | Quit the application |
+
+*** Setting... Command
+
 
 ### View menu
 
