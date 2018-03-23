@@ -13,6 +13,12 @@ The Graphical User Interface of the monitor looks like this and its composed wit
 
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMMainScreen.png)
 
+## Menu bar
 
+### File menu
+
+### View menu
+
+### Test menu
 
 
