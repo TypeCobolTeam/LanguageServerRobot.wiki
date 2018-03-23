@@ -5,7 +5,20 @@ The application can be executed as a standalone application, for instance for re
 But its is intended to be launched by the LSR application itself using the _**-m**_ or **_--monitoring_** option [See: LanguageServerRobot User guide](https://github.com/TypeCobolTeam/LanguageServerRobot/wiki/LanguageServerRobot-User-guide).
 
 ## Graphical User Interface
-The Graphical User Interface of the monitor looks like this:
+The Graphical User Interface of the monitor looks like this and its composed with the following parts:
+* A menu bar
+* A session, documents and scenarios(scripts) explorer.
+* A Scenario attributes visualizer panel.
+* An output view which displays all session messages exchanged betwwen the client and the server "via" LSR.
 
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMMainScreen.png)
+
+## Menu bar
+
+### File menu
+
+### View menu
+
+### Test menu
 
 
