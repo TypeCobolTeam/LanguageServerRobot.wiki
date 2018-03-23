@@ -55,7 +55,7 @@ The LSR replay mode is specified using the following options:
 
 
 ## Inversion of Control Replay mode
-In the LSR Inversion of Control replay mode it is assumed that it is not a user that has launched the LSR application as a standalone process, but it is a server process which as decided to run LSR. Thus in replay mode if the server has redirected LSR standard Input/Output Stream to itsel, LSR send LSP message on its standard output Stream the server receice these message on  its standard Input Stream, and the server responds to LSR using its stadard Ouput Stream..
+In the LSR Inversion of Control replay mode it is assumed that it is not a user that has launched the LSR application as a standalone process, but it is a server process which as decided to run LSR. Thus in replay mode if the server has redirected LSR standard Input/Output Stream to itself, LSR send LSP message on its standard output Stream, then the server will receive these messages on  its standard Input Stream, and the server responds to LSR using its standard Output Stream.
 
 We use Inversion of Control Replay Mode to create Server Unit tests that are replayed as Visual Studio Unit tests.
 
@@ -65,3 +65,7 @@ The LSR Inversion of Control Replay mode options are the same than those used fo
 | Options                   | Description                                          |
 | :------------------------ | :----------------------------------------------------|
 | --ioc                     | _Inversion of control._ |
+
+See the following projects for an exemple of usage:
+* [TYPECOBOL.LanguageServer](https://github.com/TypeCobolTeam/TypeCobol/tree/master/TypeCobol.LanguageServer)
+* [TYPECOBOL.LanguageServer.Test](https://github.com/TypeCobolTeam/TypeCobol/tree/master/TypeCobol.LanguageServer.Test)
