@@ -2,4 +2,10 @@
 The TypeCobol.LanguageServer.Robot.Monitor is a WPF Graphical User Interface application, that is used to monitor TypeCobol.LanguageServerRobot application (LSR).
 
 The application can be executed as a standalone application, for instance for replaying scripts, or displaying script.
-But its is intended to be launched by the LSR application itself using the _**-m**_ or **_--monitoring_** option [See: LanguageServerRogot User guide](https://github.com/TypeCobolTeam/LanguageServerRobot/wiki/LanguageServerRobot-User-guide).
+But its is intended to be launched by the LSR application itself using the _**-m**_ or **_--monitoring_** option [See: LanguageServerRobot User guide](https://github.com/TypeCobolTeam/LanguageServerRobot/wiki/LanguageServerRobot-User-guide).
+
+## Graphical User Interface
+The Graphical User Interface of the monitor looks like this:
+
+
+
