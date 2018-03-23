@@ -22,7 +22,7 @@ The menu bar provides the following menus:
 Following paragraphs will describe all menus.
 
 ### File menu
-![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRFileMenu.png)
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMFileMenu.png)
 The File menu provides the following commands.
 
 | Command | Description |
