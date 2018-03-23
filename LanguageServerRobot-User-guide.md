@@ -1,4 +1,4 @@
-# LanguageServerRobot Application
+# LanguageServerRobot Application (LSR)
 
 The LanguageServerRobot is a Windows console application, which can be launched using the following options.
 
@@ -8,7 +8,7 @@ The LanguageServerRobot is a Windows console application, which can be launched 
 **OPTIONS DESCRIPTION:**
 
 | Options                   | Description                                          |
-| ------------------------- | :----------------------------------------------------|
+| :-------------------------| :----------------------------------------------------|
 | -l, --loglevel=VALUE      | _Logging level (1=Lifecycle, 2=Message, 3=Protocol)._|
 | -v, --version             | _Show version_ |
 | -h, --help                | _Show help_ |
@@ -26,3 +26,11 @@ The LanguageServerRobot is a Windows console application, which can be launched 
 | -e, --stoperror           | _Stop a replay at the first error_ |
 | --init=PATH               | _PATH is the json file for a LSP "initialize" request_ |
 | --config=PATH             | _PATH the json file for a LSP "workspace/didChangeConfiguration" notification._ |
+
+## Recoring mode
+The LSR recording mode is specified using the following options:
+| Options                   | Description                                          |
+| :-------------------------| :----------------------------------------------------|
+| -r, --robot               | A Client launching a LSR process can redirect LSR standard Input/Output Stream, that it can send Json RPC LSP Messages using its output Stream an receive Lson RPC LSP messages from the server using its Input Stream |
+
+
