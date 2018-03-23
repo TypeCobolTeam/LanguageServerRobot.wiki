@@ -10,7 +10,7 @@ The LanguageServerRobot is a Windows console application, which can be launched 
 -  -l, --loglevel=VALUE       Logging level (1=Lifecycle, 2=Message, 3=Protocol).
 -  -v, --version              Show version
 -  -h, --help                 Show help
--      \\--lf, --logfile=PATH   PATH the target log file
+-      --lf, --logfile=PATH   PATH the target log file
 -  -p, --prompt               Prompt to start a replay
 -  -r, --robot                Robot Client/Server mode.
 -  -c, --client               Robot Client/Replay mode.
