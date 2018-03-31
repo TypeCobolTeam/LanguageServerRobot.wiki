@@ -130,6 +130,19 @@ This command starts a scenario recording, the following actions are performed:
 * The scenario item is added Under the document item.
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMDocScenarioItem.png)
 
+## Visualizing/Editing scenario attributes
+
+Scenario attributes can be visualized and edited.
+
+### Visualizing scenario attributes
+To visualize scenario attributes, just clic on the corresponding item, the right panel will display the following informations:
+* The scenario's name
+* The scenario's file
+* The scenario's decription
+
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMVisualizerView.png)
+
+
 
 
 
