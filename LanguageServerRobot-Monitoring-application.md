@@ -104,9 +104,16 @@ The following actions are performed:
 
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMScriptDisplay.png)
 
+## Document contextual menu
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMDocContextMenu.png)
 
+The Document contextual menu provides the following commands.
 
-
+| Command | Description |
+| :------ | :---------- |
+| Start Scenario... | This command will start a scenario recording |
+| Create Snapshot | This command create a scenario file from messages all exchanged in the document.  |
+| Create last save Snapshot... | This command create a scenario file from messages all exchanged in the document since the last 'textDocument/didSave' message. |
 
 
 
