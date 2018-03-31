@@ -142,6 +142,22 @@ To visualize scenario attributes, just clic on the corresponding item, the right
 
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMVisualizerView.png)
 
+### Editing scenario attributes
+To Edit scenario attributes, just double clic on the corresponding item, the right panel will display the following informations:
+* The scenario's name _(editable)_
+* The scenario's file _(not editable)_
+* The scenario's decription _(editable)_
+* The save button to save modifications
+* The cancel to cancel modifications.
+
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMEditorView.png)
+
+* The save action will update the scenario attributes in the TreeView at the left.
+
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMEditedAttributes.png)
+
+
+
 
 
 
