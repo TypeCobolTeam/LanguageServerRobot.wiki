@@ -64,5 +64,15 @@ The View menu provides the following commands.
 This command allows to show or to hide the output view its a toggle action.
 
 ## Test menu
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMTestMenu.png)
+
+The Test menu provides the following commands.
+
+| Command | Description |
+| :------ | :---------- |
+| Play scenario | This command allows to load and to replay a scenario file |
+| Play scenario with confirmation | This command allows to load and to prompt the user for replaying a scenario file |
+| Display scenario... | This command allows to load and to display in a praphical view a scenario file |
+
 
 
