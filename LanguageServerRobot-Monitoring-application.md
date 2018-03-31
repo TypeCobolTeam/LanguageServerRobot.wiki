@@ -112,8 +112,22 @@ The Document contextual menu provides the following commands.
 | Command | Description |
 | :------ | :---------- |
 | Start Scenario... | This command will start a scenario recording |
-| Create Snapshot | This command create a scenario file from messages all exchanged in the document.  |
-| Create last save Snapshot... | This command create a scenario file from messages all exchanged in the document since the last 'textDocument/didSave' message. |
+| Create Snapshot | This command create a scenario file from all messages exchanged in the document.  |
+| Create last save Snapshot... | This command create a scenario file from all messages exchanged in the document since the last 'textDocument/didSave' message. |
+
+
+### Start scenario... Command
+This command starts a scenario recording, the following actions are performed:
+
+* A dialog box informing that the scenario recording is started, the OK button will stop the recording and the Cancel button will cancel it.
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMRecordingBox.png)
+* The user can execute any LSP action in the client, LSR will record the corresponding LSP message.
+* On OK, the Save as dialog box is opened so that the user can specify the scenario file to be created.
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMSaveAsDialog.png)
+
+
+
+
 
 
 
