@@ -84,7 +84,8 @@ The following actions are performed:
 * Once the scenario file has been opened, a console Windows is opened to show the output of the scenario being executed.
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMServerConsoleView.png)
 
-* At the end of the execution, a graphical dialog is displayed to show the result of the scenarion replay.
+* At the end of the execution, a graphical dialog is displayed to show the result of the scenario replay.
+
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMResultPane.png)
 
 
