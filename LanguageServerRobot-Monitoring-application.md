@@ -125,6 +125,7 @@ This command starts a scenario recording, the following actions are performed:
 * On OK, the Save as dialog box is opened so that the user can specify the scenario file to be created.
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMSaveAsDialog.png)
 * The scenario recorded scenario is then replayed by the server and saved in the selected file and the result displayed in a dialog box.
+
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMResultPane.png)
 * The scenario item is added Under the document item.
 
