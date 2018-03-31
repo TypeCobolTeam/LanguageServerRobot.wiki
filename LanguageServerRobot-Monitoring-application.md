@@ -48,9 +48,52 @@ The Preferences setting dialog has the following properties:
 | Batch Template | This property is the Template for the command batch generated in order to replay a created script by using a dos command line.|
 
 
+### Quit Command
+This command allows to quit the monitoring application.
 
 ## View menu
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMViewMenu.png)
+
+The View menu provides the following commands.
+
+| Command | Description |
+| :------ | :---------- |
+| Output | Shows or Hides the output view |
+
+### Output Command
+This command allows to show or to hide the output view its a toggle action.
 
 ## Test menu
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMTestMenu.png)
+
+The Test menu provides the following commands.
+
+| Command | Description |
+| :------ | :---------- |
+| Play scenario | This command allows to load and to replay a scenario file |
+| Play scenario with confirmation | This command allows to load and to prompt the user for replaying a scenario file |
+| Display scenario... | This command allows to load and to display in a praphical view a scenario file |
+
+### Play scenario... Command
+This command allows to load and to replay a scenario file.
+The following actions are performed:
+
+* The open file dialog box is opened to select the scenario file.
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMOpenScriptDialog.png)
+
+* Once the scenario file has been opened, a console Windows is opened to show the output of the scenario being executed.
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMServerConsoleView.png)
+
+* At the end of the execution, a graphical dialog is displayed to show the result of the scenario replay.
+
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMResultPane.png)
+
+### Play scenario with confirmation... Command
+This command allows to load and to replay a scenario file. The execution actions are the same than in the Play scenario command, except that the user is prompted to start the execution of the scenario.
+
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMResultPane.png)
+
+
+
 
 
