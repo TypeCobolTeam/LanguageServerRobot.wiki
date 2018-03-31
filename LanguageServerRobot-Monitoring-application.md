@@ -74,5 +74,21 @@ The Test menu provides the following commands.
 | Play scenario with confirmation | This command allows to load and to prompt the user for replaying a scenario file |
 | Display scenario... | This command allows to load and to display in a praphical view a scenario file |
 
+### Play scenario... Command
+This command allows to load and to replay a scenario file.
+The following actions are performed:
+
+* The open file dialog box is opened to select the scenario file:
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMOpenScriptDialog.png)
+
+* Once the scenario file has been opened, a console Windows is opened to show the output of the scenario being executed.
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMServerConsoleView.png)
+
+* At the end of the execution, a graphical dialog is displayed to show the result of the scenarion replay.
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMResultPane.png)
+
+
+
+
 
 
