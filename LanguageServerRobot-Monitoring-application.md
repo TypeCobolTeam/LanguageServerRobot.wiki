@@ -48,8 +48,20 @@ The Preferences setting dialog has the following properties:
 | Batch Template | This property is the Template for the command batch generated in order to replay a created script by using a dos command line.|
 
 
+### Quit Command
+This command allows to quit the monitoring application.
 
 ## View menu
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMViewMenu.png)
+
+The View menu provides the following commands.
+
+| Command | Description |
+| :------ | :---------- |
+| Output | Shows or Hides the output view |
+
+### Output Command
+This command allows to show or to hide the output view its a toggle action.
 
 ## Test menu
 
