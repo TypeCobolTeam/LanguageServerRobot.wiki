@@ -93,6 +93,19 @@ This command allows to load and to replay a scenario file. The execution actions
 
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMPlayScenarioPrompt.png)
 
+### Display scenario... Command
+This command allows to load and to display in a graphical view the content of a scenario file.
+The following actions are performed:
+
+* The open file dialog box is opened to select the scenario file.
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMOpenScriptDialog.png)
+
+* Once the scenario file has been opened, a graphical dialog box is displayed to view the content of the file, here is a sample screenshot:
+
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMScriptDisplay.png)
+
+
+
 
 
 
