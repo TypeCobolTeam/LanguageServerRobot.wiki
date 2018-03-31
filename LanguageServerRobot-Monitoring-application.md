@@ -128,6 +128,9 @@ This command starts a scenario recording, the following actions are performed:
 
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMResultPane.png)
 * The scenario item is added Under the document item.
+![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMDocScenarioItem.png)
+
+
 
 
 
