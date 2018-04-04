@@ -46,6 +46,9 @@ The Preferences setting dialog has the following properties:
 | Script Repository path | This propery value is the directory where session and script files are stored. | 
 | LSR Replay arguments | This property value is the Template arguments passed to the TYPECOBOL.LanguageServer.exe application. So : {0} will be set to the "Server Path" property value. {1} will be given the file path value of the script to be replayed. {2} will be given the server specific options value.| 
 | Batch Template | This property is the Template for the command batch generated in order to replay a created script by using a dos command line.|
+| Mail Receiver | The email address to forward scenario report. | 
+| Smtp Server | The Smtp Server. | 
+| Smtp Port | The Smtp port. | 
 
 
 ### Quit Command
@@ -114,6 +117,7 @@ The Document contextual menu provides the following commands.
 | Start Scenario... | This command will start a scenario recording |
 | Create Snapshot | This command create a scenario file from all messages exchanged in the document.  |
 | Create last save Snapshot... | This command create a scenario file from all messages exchanged in the document since the last 'textDocument/didSave' message. |
+| Email last save Snapshot | Email the last save snapshot scenario |
 
 
 ### Start scenario... Command
@@ -129,6 +133,10 @@ This command starts a scenario recording, the following actions are performed:
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMResultPane.png)
 * The scenario item is added Under the document item.
 ![](https://raw.githubusercontent.com/wiki/TypeCobolTeam/LanguageServerRobot/images/LSRMDocScenarioItem.png)
+
+### Email last save Snapshot
+This command allows so send an email containing the a scenario containing all message from the last save LSP message.
+See in the settings for email address and stmp configuration.
 
 ## Visualizing/Editing scenario attributes
 
